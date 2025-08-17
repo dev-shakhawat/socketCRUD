@@ -1,0 +1,14 @@
+@import "tailwindcss"; 
+
+
+@theme{
+    /* color */
+    --color-primary: #111827;
+    --color-secondary: #374151; 
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
