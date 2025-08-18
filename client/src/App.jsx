@@ -21,11 +21,9 @@ function App() {
     socket.on("getAllTodo" , (data) => {
       setAllTask(data)
     })
-     
+    
   }, []);
-
-  console.log(alltask);
-  
+ 
  
 
 
@@ -46,7 +44,7 @@ function App() {
 
         {/* all task */}
         <ul className="  text-sm font-medium text-gray-900   dark:text-white max-h-100 overflow-y-scroll  ">
-          {alltask.length > 0 ? alltask.map((task , i) => <List key={i} listTxt={task.task} />) : <List/>}
+          {alltask.length > 0 ? alltask.map((task , i) => <List key={i} listTxt={task.task} id={task._id} setAllTask={setAllTask} />) : <List/>}
           
         </ul>
       </div>
